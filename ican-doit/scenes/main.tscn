@@ -1,3 +1,20 @@
 [gd_scene format=3 uid="uid://bw0n2gsdrmii8"]
 
 [node name="Main" type="Node2D" unique_id=1241030751]
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=2131340770]
+offset_left = 176.0
+offset_top = 41.0
+offset_right = 976.0
+offset_bottom = 185.0
+theme_override_font_sizes/normal_font_size = 100
+text = "Ikan Do It"
+horizontal_alignment = 1
+
+[node name="Start" type="Button" parent="." unique_id=510172099]
+offset_left = 412.0
+offset_top = 307.0
+offset_right = 737.0
+offset_bottom = 455.0
+theme_override_font_sizes/font_size = 80
+text = "Start"

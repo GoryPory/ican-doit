@@ -26,11 +26,16 @@ func _ready() -> void:
 	player.died.connect(_on_player_died)
 	spawn_timer.timeout.connect(_spawn_obstacle)
 	score_changed.connect(gui._on_score_update)
-
+	game_over.connect(gui._on_game_over)
+	gui.game_over.get_node("Restart").pressed.connect(_restart)
+	
 	if auto_start:
 		start_game()
 	else:
 		player.set_physics_process(false)
+		
+func _restart():
+	start_game()
 
 #tomboldebug nanti dihapus pls
 func _unhandled_key_input(event: InputEvent) -> void:

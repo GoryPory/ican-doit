@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://caqb62dqg5spb"]
+
+[ext_resource type="Script" uid="uid://bjyukhsk24oq6" path="res://scripts/game_manager.gd" id="1_glms7"]
+[ext_resource type="PackedScene" uid="uid://bw0n2gsdrmii8" path="res://scenes/main.tscn" id="2_udu3i"]
+
+[node name="GameManager" type="Node" unique_id=1684925890]
+script = ExtResource("1_glms7")
+
+[node name="Main" parent="." unique_id=1241030751 instance=ExtResource("2_udu3i")]
