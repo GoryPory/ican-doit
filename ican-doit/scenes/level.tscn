@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bx3ryeigxqh03"]
+
+[ext_resource type="Script" uid="uid://yujm572q3dij" path="res://scripts/level.gd" id="1_w7c3h"]
+[ext_resource type="PackedScene" uid="uid://d34ytae328llq" path="res://scenes/player.tscn" id="2_w8frs"]
+
+[node name="Level" type="Node2D" unique_id=243787238]
+script = ExtResource("1_w7c3h")
+
+[node name="Player" parent="." unique_id=1099468817 instance=ExtResource("2_w8frs")]
+position = Vector2(240, 320)
+
+[node name="Obstacles" type="Node2D" parent="." unique_id=1645678961]
+
+[node name="SpawnTimer" type="Timer" parent="." unique_id=309891321]
