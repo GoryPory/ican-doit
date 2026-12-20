@@ -1,0 +1,38 @@
+class_name Player
+extends CharacterBody2D
+
+signal died
+
+@export var buoyancy: float = -700.0
+@export var dive_impulse: float = 320.0
+@export var max_up_speed: float = -350.0
+@export var max_down_speed: float = 450.0
+
+var is_dead: bool = false
+
+func _physics_process(delta: float) -> void:
+	if is_dead:
+		return
+
+	velocity.y += buoyancy * delta
+	if Input.is_action_just_pressed("swim_down"):
+		velocity.y = dive_impulse
+
+	velocity.y = clampf(velocity.y, max_up_speed, max_down_speed)
+	move_and_slide()
+
+	# Pitch nose up when floating, down when diving.
+	rotation = clampf(velocity.y / 600.0, -0.5, 0.5)
+
+func die() -> void:
+	if is_dead:
+		return
+	is_dead = true
+	velocity = Vector2.ZERO
+	died.emit()
+
+func reset(start_pos: Vector2) -> void:
+	is_dead = false
+	global_position = start_pos
+	velocity = Vector2.ZERO
+	rotation = 0.0
