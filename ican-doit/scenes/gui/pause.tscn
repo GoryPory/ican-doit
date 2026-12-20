@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://c4l2oap0e8w5o"]
+
+[node name="Pause" type="Node2D" unique_id=1909228158]
+
+[node name="LabelThatSaysPaused" type="RichTextLabel" parent="." unique_id=381888550]
+offset_left = 276.0
+offset_top = 22.0
+offset_right = 876.0
+offset_bottom = 170.0
+theme_override_font_sizes/normal_font_size = 100
+text = "Paused"
+horizontal_alignment = 1
+
+[node name="Resume" type="Button" parent="." unique_id=1591553641]
+offset_left = 400.0
+offset_top = 240.0
+offset_right = 740.0
+offset_bottom = 339.0
+theme_override_font_sizes/font_size = 60
+text = "Resume"
+
+[node name="MainMenu" type="Button" parent="." unique_id=1878955]
+offset_left = 400.0
+offset_top = 366.0
+offset_right = 740.0
+offset_bottom = 465.0
+theme_override_font_sizes/font_size = 60
+text = "Main Menu"

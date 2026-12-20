@@ -14,6 +14,7 @@ const DEBRIS_SCENE := preload("res://scenes/obstacles/debris.tscn")
 @onready var player: Player = $Player
 @onready var obstacles: Node2D = $Obstacles
 @onready var spawn_timer: Timer = $SpawnTimer
+@onready var gui: Node2D = $GUI
 
 var _start_pos: Vector2
 var _distance: float = 0.0
@@ -24,6 +25,7 @@ func _ready() -> void:
 	_start_pos = player.global_position
 	player.died.connect(_on_player_died)
 	spawn_timer.timeout.connect(_spawn_obstacle)
+	score_changed.connect(gui._on_score_update)
 
 	if auto_start:
 		start_game()

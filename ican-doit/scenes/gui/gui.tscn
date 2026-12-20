@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dip5cn542pquk"]
+
+[ext_resource type="Script" uid="uid://b3wnrksvlfkns" path="res://scenes/gui/gui.gd" id="1_x2qsw"]
+[ext_resource type="PackedScene" uid="uid://c4l2oap0e8w5o" path="res://scenes/gui/pause.tscn" id="2_0jpgx"]
+
+[node name="GUI" type="Node2D" unique_id=713789784]
+script = ExtResource("1_x2qsw")
+
+[node name="ScoreDisplay" type="RichTextLabel" parent="." unique_id=130921600]
+offset_left = 276.0
+offset_top = 30.0
+offset_right = 876.0
+offset_bottom = 120.0
+theme_override_font_sizes/normal_font_size = 60
+text = "0"
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Pause" parent="." unique_id=1909228158 instance=ExtResource("2_0jpgx")]
+
+[node name="PauseButton" type="Button" parent="." unique_id=1718902601]
+offset_left = 23.0
+offset_top = 20.0
+offset_right = 114.0
+offset_bottom = 114.0
+text = "Pause"
+
+[connection signal="pressed" from="PauseButton" to="." method="_on_pause_button_pressed"]
