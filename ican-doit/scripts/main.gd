@@ -1,10 +1,18 @@
 extends Node2D
 
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	get_node("Start").pressed.connect(GameManager.start_game)
-	print("hi there")
+@onready var title: RichTextLabel = $Title
+@onready var start_btn: Button = $Start
+@onready var credits_btn: Button = $Credits
+@onready var credits_panel: Panel = $CreditsPanel
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+func _ready() -> void:
+	start_btn.pressed.connect(GameManager.start_game)
+	credits_btn.pressed.connect(_set_credits_open.bind(true))
+	credits_panel.get_node("Close").pressed.connect(_set_credits_open.bind(false))
+	_set_credits_open(false)
+
+func _set_credits_open(open: bool) -> void:
+	credits_panel.visible = open
+	title.visible = not open
+	start_btn.visible = not open
+	credits_btn.visible = not open

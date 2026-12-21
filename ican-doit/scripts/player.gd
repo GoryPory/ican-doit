@@ -18,15 +18,18 @@ func _ready():
 	bloop_player.stream = BLOOP_SOUND
 	add_child(bloop_player)
 
+func _unhandled_input(event: InputEvent) -> void:
+	if is_dead:
+		return
+	if event.is_action_pressed("swim_down") and not event.is_echo():
+		velocity.y = dive_impulse
+		bloop_player.play()
+
 func _physics_process(delta: float) -> void:
 	if is_dead:
 		return
 
 	velocity.y += buoyancy * delta
-	if Input.is_action_just_pressed("swim_down"):
-		velocity.y = dive_impulse
-		bloop_player.play()
-
 	velocity.y = clampf(velocity.y, max_up_speed, max_down_speed)
 	move_and_slide()
 

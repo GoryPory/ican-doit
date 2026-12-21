@@ -18,6 +18,10 @@ func _ready() -> void:
 	#pause.get_node("MainMenu").pressed.connect(_on_main_menu_pressed)
 	pause.get_node("MainMenu").pressed.connect(_on_back_pressed)
 	score_display.position.x = get_viewport_rect().size.x/2 - 300
+	score_display.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	pause_button.action_mode = BaseButton.ACTION_MODE_BUTTON_PRESS
+	pause_button.focus_mode = Control.FOCUS_NONE
+	pause.get_node("Resume").focus_mode = Control.FOCUS_NONE
 	game_over.get_node("Restart").pressed.connect(restart)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

@@ -21,3 +21,53 @@ offset_right = 737.0
 offset_bottom = 455.0
 theme_override_font_sizes/font_size = 80
 text = "Start"
+
+[node name="Credits" type="Button" parent="." unique_id=1842901123]
+offset_left = 447.0
+offset_top = 480.0
+offset_right = 702.0
+offset_bottom = 560.0
+theme_override_font_sizes/font_size = 44
+text = "Credits"
+
+[node name="CreditsPanel" type="Panel" parent="." unique_id=1842901124]
+visible = false
+offset_left = 156.0
+offset_top = 64.0
+offset_right = 996.0
+offset_bottom = 584.0
+
+[node name="CreditsText" type="RichTextLabel" parent="CreditsPanel" unique_id=1842901125]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 24.0
+offset_right = 808.0
+offset_bottom = 428.0
+theme_override_font_sizes/normal_font_size = 22
+theme_override_font_sizes/bold_font_size = 26
+bbcode_enabled = true
+text = "[center][b]CREDITS[/b][/center]
+
+[b]Team[/b]
+- Game Production: Daffa (36)
+- Game Designer: Zyan (24), fikri (206)
+- Programmer: Citrus (23), gori (200)
+- Audio Artist: ei (257)
+
+[b]Audio & SFX[/b]
+- Water Splash 3 (ZapSplat)
+- Sub Element Bass Impact 3 (ZapSplat)
+- Underwater Ambience (ZapSplat)
+- UI Button Click - benzix2 (Freesound)
+- Videogame Menu Button Click - Christopherderp (Freesound)
+- Bubbles 001 - ristooooo1 (Freesound)
+- Additional Audio Editing: Audacity"
+
+[node name="Close" type="Button" parent="CreditsPanel" unique_id=1842901126]
+layout_mode = 0
+offset_left = 320.0
+offset_top = 444.0
+offset_right = 520.0
+offset_bottom = 504.0
+theme_override_font_sizes/font_size = 32
+text = "Back"
