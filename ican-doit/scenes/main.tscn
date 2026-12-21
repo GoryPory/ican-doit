@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://ct4dp3j8ufdsh" path="res://assets/background by ei.png" id="2_tbgi4"]
 [ext_resource type="Texture2D" uid="uid://cj6o3s5rlfyi" path="res://assets/Start.png" id="3_tbgi4"]
 [ext_resource type="Texture2D" uid="uid://dkndibj8upl6u" path="res://assets/tombol credit.png" id="4_tefeu"]
+[ext_resource type="Script" uid="uid://ca6yhketplj5k" path="res://scenes/quit.gd" id="6_o6xl0"]
 [ext_resource type="Texture2D" uid="uid://cb87onmp23dim" path="res://assets/exit.png" id="6_tefeu"]
 
 [node name="Main" type="Node2D" unique_id=1241030751]
@@ -33,15 +34,26 @@ flat = true
 
 [node name="Credits" type="Button" parent="." unique_id=1842901123]
 offset_left = 1068.0
-offset_top = 19.00003
+offset_top = 20.0
 offset_right = 1676.0
-offset_bottom = 627.0
+offset_bottom = 628.0
 scale = Vector2(0.1, 0.1)
 theme_override_font_sizes/font_size = 44
 icon = ExtResource("4_tefeu")
 flat = true
 
+[node name="Quit" type="Button" parent="." unique_id=379066598]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 628.0
+offset_bottom = 628.0
+scale = Vector2(0.1, 0.1)
+icon = ExtResource("6_tefeu")
+flat = true
+script = ExtResource("6_o6xl0")
+
 [node name="CreditsPanel" type="Panel" parent="." unique_id=1842901124]
+visible = false
 offset_left = 156.0
 offset_top = 64.0
 offset_right = 996.0
