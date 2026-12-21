@@ -1,6 +1,6 @@
 extends Node2D
 
-@onready var title: RichTextLabel = $Title
+@onready var title: Sprite2D = $Title
 @onready var start_btn: Button = $Start
 @onready var credits_btn: Button = $Credits
 @onready var credits_panel: Panel = $CreditsPanel

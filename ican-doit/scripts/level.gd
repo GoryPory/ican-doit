@@ -117,4 +117,7 @@ func _on_player_died() -> void:
 		child.set_physics_process(false)
 	print("Game Over! Jarak: %d m" % int(_distance))
 	death_player.play()
+	if int(_distance) > GameManager.best_distance:
+		GameManager.best_distance = int(_distance)
+		GameManager.save_game()
 	game_over.emit(int(_distance))

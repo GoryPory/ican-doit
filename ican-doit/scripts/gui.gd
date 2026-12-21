@@ -67,8 +67,8 @@ func _on_game_over(distance: int):
 	score_display.hide()
 	current_score = distance
 	game_over.get_node("Info").text = "Game Over!
-you ded
 
-Score: "+ str(current_score)
+Score: " + str(current_score) + "
+Highscore: " + str(GameManager.best_distance)
 	game_over.show()
 	

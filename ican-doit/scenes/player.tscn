@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://d34ytae328llq"]
 
 [ext_resource type="Script" uid="uid://4561m2m0lj1c" path="res://scripts/player.gd" id="1_g2els"]
-[ext_resource type="Texture2D" uid="uid://y1cdsy8myd2w" path="res://icon.svg" id="2_qhqgy"]
+[ext_resource type="Texture2D" uid="uid://deh6rlhss4c1d" path="res://assets/IWAK TEMPE.png" id="2_g2els"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4kxuq"]
 radius = 45.0
@@ -9,8 +9,11 @@ radius = 45.0
 [node name="Player" type="CharacterBody2D" unique_id=1099468817]
 script = ExtResource("1_g2els")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=59444429]
-texture = ExtResource("2_qhqgy")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1305028980]
 shape = SubResource("CircleShape2D_4kxuq")
+
+[node name="IwakTempe" type="Sprite2D" parent="." unique_id=830546937]
+position = Vector2(27.136724, -17.656248)
+scale = Vector2(0.41661343, 0.41661355)
+texture = ExtResource("2_g2els")
+flip_h = true

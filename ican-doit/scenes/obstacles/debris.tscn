@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://680i6k1mua86"]
 
 [ext_resource type="Script" uid="uid://badesi8fudeq8" path="res://scripts/obstacle.gd" id="1_knrp0"]
-[ext_resource type="Texture2D" uid="uid://y1cdsy8myd2w" path="res://icon.svg" id="2_lc37g"]
+[ext_resource type="Texture2D" uid="uid://s0orpjiikvjo" path="res://assets/bom laut 2.png" id="2_knrp0"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4kxuq"]
 radius = 45.0
@@ -9,9 +9,10 @@ radius = 45.0
 [node name="Debris" type="Area2D" unique_id=326472764]
 script = ExtResource("1_knrp0")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2056223937]
-modulate = Color(0.89513373, 0.8360198, 0.52639776, 1)
-texture = ExtResource("2_lc37g")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=858333416]
 shape = SubResource("CircleShape2D_4kxuq")
+
+[node name="BomLaut2" type="Sprite2D" parent="." unique_id=1364834268]
+position = Vector2(-9, -21)
+scale = Vector2(0.3913728, 0.39987406)
+texture = ExtResource("2_knrp0")

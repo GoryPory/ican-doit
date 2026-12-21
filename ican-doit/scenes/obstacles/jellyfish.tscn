@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dv62ojbpxcxug"]
 
 [ext_resource type="Script" uid="uid://badesi8fudeq8" path="res://scripts/obstacle.gd" id="1_ccjmq"]
-[ext_resource type="Texture2D" uid="uid://y1cdsy8myd2w" path="res://icon.svg" id="2_8n6y0"]
+[ext_resource type="Texture2D" uid="uid://bl8s2ul21r2kv" path="res://assets/UBUR UBUR.png" id="2_ccjmq"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4kxuq"]
 radius = 45.0
@@ -10,9 +10,10 @@ radius = 45.0
 script = ExtResource("1_ccjmq")
 bob_amplitude = 35.0
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1268528568]
-modulate = Color(1.6095817, 1.3682706, 1.5105822, 1)
-texture = ExtResource("2_8n6y0")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1436090072]
 shape = SubResource("CircleShape2D_4kxuq")
+
+[node name="UburUbur" type="Sprite2D" parent="." unique_id=231851066]
+position = Vector2(-5.0000005, 32.000004)
+scale = Vector2(0.48464912, 0.48464918)
+texture = ExtResource("2_ccjmq")

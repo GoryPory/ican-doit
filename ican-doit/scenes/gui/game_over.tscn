@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://dsr5ktjf6eg8f"]
 
+[ext_resource type="Texture2D" uid="uid://b4a0s8248oxt3" path="res://assets/playbuttonpdn.png" id="1_a3qhw"]
+
 [node name="GameOver" type="Node2D" unique_id=266973532]
 
 [node name="Info" type="RichTextLabel" parent="." unique_id=2014832317]
@@ -7,17 +9,20 @@ offset_left = 214.0
 offset_top = 47.0
 offset_right = 921.0
 offset_bottom = 525.0
+theme_override_colors/default_color = Color(0.1254902, 0.2509804, 0.3764706, 1)
 theme_override_font_sizes/normal_font_size = 60
 text = "Game Over!
-you ded
 
-Score: [text]"
+Score: [text]
+Highscore: [text]"
 horizontal_alignment = 1
 
 [node name="Restart" type="Button" parent="." unique_id=1726412833]
-offset_left = 455.0
-offset_top = 423.0
-offset_right = 677.0
-offset_bottom = 544.0
+offset_left = 472.0
+offset_top = 394.00003
+offset_right = 1080.0
+offset_bottom = 1002.0
+scale = Vector2(0.3, 0.3)
 theme_override_font_sizes/font_size = 60
-text = "Restart"
+icon = ExtResource("1_a3qhw")
+flat = true

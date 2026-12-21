@@ -8,3 +8,5 @@ func _ready() -> void:
 
 func _on_value_changed(new_value: float) -> void:
 	AudioServer.set_bus_volume_db(bus, linear_to_db(new_value))
+	GameManager.volume = new_value
+	GameManager.save_game()
