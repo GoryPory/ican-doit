@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://bw0n2gsdrmii8"]
 
+[ext_resource type="Script" uid="uid://df322iehd7a81" path="res://scripts/main.gd" id="1_o5qli"]
+
 [node name="Main" type="Node2D" unique_id=1241030751]
+script = ExtResource("1_o5qli")
 
 [node name="Title" type="RichTextLabel" parent="." unique_id=2131340770]
 offset_left = 176.0

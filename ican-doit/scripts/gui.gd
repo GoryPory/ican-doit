@@ -52,7 +52,7 @@ func _on_resume_pressed():
 
 func _on_back_pressed():
 	get_tree().paused = false
-	get_tree().get_root().get_node("GameManager")._back_to_main_menu()
+	get_tree().get_root().get_node("GameManager").go_to_menu()
 
 func _on_score_update(meters: int):
 	current_score = meters

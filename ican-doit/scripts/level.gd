@@ -7,6 +7,10 @@ const BOMB_SCENE := preload("res://scenes/obstacles/bomb.tscn")
 const JELLY_SCENE := preload("res://scenes/obstacles/jellyfish.tscn")
 const DEBRIS_SCENE := preload("res://scenes/obstacles/debris.tscn")
 
+const DEATH_SOUND := preload("res://sfx/thud1.mp3")
+
+var death_player := AudioStreamPlayer.new()
+
 @export var auto_start: bool = true
 @export var base_speed: float = 250.0
 @export var pixels_per_meter: float = 25.0
@@ -28,6 +32,9 @@ func _ready() -> void:
 	score_changed.connect(gui._on_score_update)
 	game_over.connect(gui._on_game_over)
 	gui.game_over.get_node("Restart").pressed.connect(_restart)
+	
+	death_player.stream = DEATH_SOUND
+	add_child(death_player)
 	
 	if auto_start:
 		start_game()
@@ -109,4 +116,5 @@ func _on_player_died() -> void:
 	for child in obstacles.get_children():
 		child.set_physics_process(false)
 	print("Game Over! Jarak: %d m" % int(_distance))
+	death_player.play()
 	game_over.emit(int(_distance))

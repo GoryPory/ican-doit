@@ -3,12 +3,20 @@ extends CharacterBody2D
 
 signal died
 
+
 @export var buoyancy: float = -700.0
 @export var dive_impulse: float = 320.0
 @export var max_up_speed: float = -350.0
 @export var max_down_speed: float = 450.0
 
+const BLOOP_SOUND := preload("res://sfx/bloop_click.wav")
+var bloop_player := AudioStreamPlayer.new()
+
 var is_dead: bool = false
+
+func _ready():
+	bloop_player.stream = BLOOP_SOUND
+	add_child(bloop_player)
 
 func _physics_process(delta: float) -> void:
 	if is_dead:
@@ -17,6 +25,7 @@ func _physics_process(delta: float) -> void:
 	velocity.y += buoyancy * delta
 	if Input.is_action_just_pressed("swim_down"):
 		velocity.y = dive_impulse
+		bloop_player.play()
 
 	velocity.y = clampf(velocity.y, max_up_speed, max_down_speed)
 	move_and_slide()

@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://c4l2oap0e8w5o"]
 
+[ext_resource type="Script" uid="uid://d170uce7u2fbc" path="res://scenes/gui/volume.gd" id="1_4k24j"]
+
 [node name="Pause" type="Node2D" unique_id=1909228158]
 
 [node name="LabelThatSaysPaused" type="RichTextLabel" parent="." unique_id=381888550]
@@ -26,3 +28,13 @@ offset_right = 740.0
 offset_bottom = 465.0
 theme_override_font_sizes/font_size = 60
 text = "Main Menu"
+
+[node name="Volume" type="HSlider" parent="." unique_id=2004117526]
+offset_left = 405.0
+offset_top = 473.0
+offset_right = 737.0
+offset_bottom = 581.0
+max_value = 1.0
+step = 0.05
+value = 1.0
+script = ExtResource("1_4k24j")

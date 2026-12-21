@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="IcanDoit"
-run/main_scene="uid://caqb62dqg5spb"
+run/main_scene="uid://bw0n2gsdrmii8"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[autoload]
+
+GameManager="*uid://bjyukhsk24oq6"
 
 [display]
 
