@@ -38,10 +38,12 @@ func _ready():
 		_on_node_added(button)
 
 func start_game():
+	Music.play_level()
 	_change_scene(LEVEL)
 	
 func go_to_menu():
 	_change_scene(MAIN)
+	Music.play_menu()
 	
 func _change_scene(path: String) -> void:
 	get_tree().paused = false

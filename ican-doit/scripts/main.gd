@@ -10,6 +10,7 @@ func _ready() -> void:
 	credits_btn.pressed.connect(_set_credits_open.bind(true))
 	credits_panel.get_node("Close").pressed.connect(_set_credits_open.bind(false))
 	_set_credits_open(false)
+	Music.play_menu()
 
 func _set_credits_open(open: bool) -> void:
 	credits_panel.visible = open
